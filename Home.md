@@ -1,4 +1,4 @@
-# IP Check — Who Dis?
+# IP Check — Find the source
 
 Let's say you got a sketchy IP hitting your firewall… time to investigate. Here are some awesome tools:
 
